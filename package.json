@@ -1,0 +1,14 @@
+{
+  "name": "cognifyz-task-5-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REST API CRUD and front-end interaction demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
